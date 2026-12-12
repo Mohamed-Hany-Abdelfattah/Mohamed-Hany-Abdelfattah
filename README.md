@@ -89,6 +89,13 @@ Computer Science student with a B.Sc. in **Physics & Computer Science** from the
 End-to-end analytics pipeline over **38,576 US loans (2021)** — Python cleaning and 15 engineered features, a T-SQL validation layer (7 checks, 5 views, 3 procedures), and a **6-page Power BI risk report** with drill-through, drill-down, report-page tooltips and row-level security. Funded **$435.8M** against **$473.1M** repaid, and quantifies **13.82% default → $65.5M portfolio at risk, 43.1% loss given default**; grade G defaults at **31.3%** vs **5.7%** for grade A, and 60-month loans at **22.3%** vs **10.7%** for 36-month. Every headline total is reproduced independently in Python, SQL Server and Power BI.
 
 ### 📊 [Superstore Power BI Dashboard](https://github.com/Mohamed-Hany-Abdelfattah/Superstore-PowerBI-Dashboard)
+
+<p align="center">
+  <a href="https://github.com/Mohamed-Hany-Abdelfattah/Superstore-PowerBI-Dashboard">
+    <img src="assets/superstore_cover.png" alt="Superstore Power BI Dashboard" width="100%">
+  </a>
+</p>
+
 > **Microsoft Power BI** · Power Query · 16 DAX Measures · Row-Level Security
 
 End-to-end **Business Intelligence solution** over **9,994 retail transactions (2016–2019)**: **Power Query** ETL, a **star schema** with a dedicated date dimension, **16 DAX measures** (YoY growth, running totals, loss-making %), **3 interactive report pages** with **9 slicers** and **drill-through**, and **5 Row-Level Security roles** for region-based access. Surfaces **+20.4% YoY sales growth** — while **Furniture runs at just ~2% margin**.
