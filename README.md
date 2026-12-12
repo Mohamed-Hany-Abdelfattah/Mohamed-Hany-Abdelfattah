@@ -76,6 +76,18 @@ Computer Science student with a B.Sc. in **Physics & Computer Science** from the
 
 ## 📌 Featured Projects
 
+### 🏦 [DataVision — Bank Loan Analysis & Credit Risk Intelligence](https://github.com/Mohamed-Hany-Abdelfattah/DataVision)
+
+<p align="center">
+  <a href="https://github.com/Mohamed-Hany-Abdelfattah/DataVision">
+    <img src="https://raw.githubusercontent.com/Mohamed-Hany-Abdelfattah/DataVision/main/assets/cover.png" alt="DataVision — Bank Loan Analysis & Credit Risk Intelligence" width="100%">
+  </a>
+</p>
+
+> **Python** · **SQL Server** · **Power BI** · 79 DAX measures · 8 RLS roles · DEPI graduation project
+
+End-to-end analytics pipeline over **38,576 US loans (2021)** — Python cleaning and 15 engineered features, a T-SQL validation layer (7 checks, 5 views, 3 procedures), and a **6-page Power BI risk report** with drill-through, drill-down, report-page tooltips and row-level security. Funded **$435.8M** against **$473.1M** repaid, and quantifies **13.82% default → $65.5M portfolio at risk, 43.1% loss given default**; grade G defaults at **31.3%** vs **5.7%** for grade A, and 60-month loans at **22.3%** vs **10.7%** for 36-month. Every headline total is reproduced independently in Python, SQL Server and Power BI.
+
 ### 📊 [Superstore Power BI Dashboard](https://github.com/Mohamed-Hany-Abdelfattah/Superstore-PowerBI-Dashboard)
 > **Microsoft Power BI** · Power Query · 16 DAX Measures · Row-Level Security
 
