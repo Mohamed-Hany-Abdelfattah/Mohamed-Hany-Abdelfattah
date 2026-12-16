@@ -112,7 +112,7 @@ Full **Data Cleaning → Analysis → Dashboard** pipeline over **9,993 line ite
 
 Normalized **SQL Server** database built from the Central Superstore Excel data (**2,323 order lines, 2013–2016**): a **BULK INSERT ETL** into **10 core tables with 10 foreign keys**, **20 analytical queries** (multi-table joins, `CASE`, subqueries, CTEs, `LAG`/`ROW_NUMBER`), plus **5 views and 4 stored procedures** as a bonus layer. Headline KPIs: **$501,239.89 sales** and **$39,706.36 profit (7.92% margin)** — while **Texas + Illinois alone lose $38,337.24** on ~38% average discounts.
 
-### 🚢 [Titanic EDA](https://github.com/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA)
+### 🚢 [Titanic EDA](https://github.com/Mohamed-Hany-Abdelfattah/Titanic_EDA)
 
 > **Python** · Pandas · Matplotlib · Jupyter Notebook · 9 charts
 
