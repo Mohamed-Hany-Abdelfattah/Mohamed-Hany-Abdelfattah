@@ -106,6 +106,12 @@ End-to-end **Business Intelligence solution** over **9,994 retail transactions (
 
 Full **Data Cleaning → Analysis → Dashboard** pipeline over **9,993 line items (2016–2019)**: a deduplicated clean sheet with **5 engineered columns**, **7 pivot analyses**, a **Filter Panel with Slicers**, **5 KPI cards**, and **5 charts**. Surfaces that Furniture earns a **2.49% margin** and the `Tables` sub-category is **loss-making**.
 
+### 🗄️ [Mini-Project 5 — Central Superstore Sales & Profitability](https://github.com/Mohamed-Hany-Abdelfattah/MiniProject5-Central-Superstore)
+
+> **Microsoft SQL Server** · SSMS · T-SQL · 10-table normalized schema · 20 analytical queries
+
+Normalized **SQL Server** database built from the Central Superstore Excel data (**2,323 order lines, 2013–2016**): a **BULK INSERT ETL** into **10 core tables with 10 foreign keys**, **20 analytical queries** (multi-table joins, `CASE`, subqueries, CTEs, `LAG`/`ROW_NUMBER`), plus **5 views and 4 stored procedures** as a bonus layer. Headline KPIs: **$501,239.89 sales** and **$39,706.36 profit (7.92% margin)** — while **Texas + Illinois alone lose $38,337.24** on ~38% average discounts.
+
 ### 📊 [Sales Analytics Dashboard 2022–2025](https://github.com/Mohamed-Hany-Abdelfattah/SALES-ANALYTICS-DASHBOARD)
 
 > **Microsoft Excel** · No VBA · 8 Filters · YoY Engine · EGP/USD Toggle
