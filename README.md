@@ -112,6 +112,12 @@ Full **Data Cleaning → Analysis → Dashboard** pipeline over **9,993 line ite
 
 Normalized **SQL Server** database built from the Central Superstore Excel data (**2,323 order lines, 2013–2016**): a **BULK INSERT ETL** into **10 core tables with 10 foreign keys**, **20 analytical queries** (multi-table joins, `CASE`, subqueries, CTEs, `LAG`/`ROW_NUMBER`), plus **5 views and 4 stored procedures** as a bonus layer. Headline KPIs: **$501,239.89 sales** and **$39,706.36 profit (7.92% margin)** — while **Texas + Illinois alone lose $38,337.24** on ~38% average discounts.
 
+### 🚢 [Titanic EDA](https://github.com/Mohamed-Hany-Abdelfattah/Mini_Python_6_Titanic_EDA)
+
+> **Python** · Pandas · Matplotlib · Jupyter Notebook · 9 charts
+
+Complete **exploratory data analysis** of the **891 Titanic passengers** in Python: a documented missing-data audit and cleaning step (median `Age` by class & sex, `Cabin` → `HasCabin` flag, 4 engineered features), descriptive statistics, a **Pearson correlation matrix**, and **9 Matplotlib visualizations**. Overall survival was **38.4%**: women survived at **74.2%** vs **18.9%** for men, and **1st-class females (96.8%)** vs **3rd-class males (13.5%)** is an **~83-point gap**. Ends with 6 recommendations and exports every table and figure to `outputs/`.
+
 ### 📊 [Sales Analytics Dashboard 2022–2025](https://github.com/Mohamed-Hany-Abdelfattah/SALES-ANALYTICS-DASHBOARD)
 
 > **Microsoft Excel** · No VBA · 8 Filters · YoY Engine · EGP/USD Toggle
