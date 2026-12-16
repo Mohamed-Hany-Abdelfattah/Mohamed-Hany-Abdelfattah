@@ -106,7 +106,7 @@ End-to-end **Business Intelligence solution** over **9,994 retail transactions (
 
 Full **Data Cleaning → Analysis → Dashboard** pipeline over **9,993 line items (2016–2019)**: a deduplicated clean sheet with **5 engineered columns**, **7 pivot analyses**, a **Filter Panel with Slicers**, **5 KPI cards**, and **5 charts**. Surfaces that Furniture earns a **2.49% margin** and the `Tables` sub-category is **loss-making**.
 
-### 🗄️ [Mini-Project 5 — Central Superstore Sales & Profitability](https://github.com/Mohamed-Hany-Abdelfattah/MiniProject5-Central-Superstore)
+### 🗄️ [Central Superstore Sales & Profitability](https://github.com/Mohamed-Hany-Abdelfattah/MiniProject5-Central-Superstore)
 
 > **Microsoft SQL Server** · SSMS · T-SQL · 10-table normalized schema · 20 analytical queries
 
