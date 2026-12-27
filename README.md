@@ -161,15 +161,6 @@ Production-style, highly-available & scalable web application on AWS — a 9-pha
 
 ## 📜 Certifications
 
-<p align="center">
-  <a href="https://courses.cognitiveclass.ai/certificates/563ee71a3eba41c9862b2a63cb2b4983">
-    <img src="assets/certificates/cert-data-analysis-python.png" alt="Data Analysis with Python certificate" width="49%">
-  </a>
-  <a href="https://courses.cognitiveclass.ai/certificates/cd4a70d730414669a3d99deb9dba3807">
-    <img src="assets/certificates/cert-sql-and-relational-databases-101.png" alt="SQL and Relational Databases 101 certificate" width="49%">
-  </a>
-</p>
-
 | Certification | Issuer |
 |---------------|--------|
 | 🐍 [Data Analysis with Python](https://courses.cognitiveclass.ai/certificates/563ee71a3eba41c9862b2a63cb2b4983) | IBM (via Cognitive Class) |
