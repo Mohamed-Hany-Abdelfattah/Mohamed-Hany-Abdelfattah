@@ -161,8 +161,19 @@ Production-style, highly-available & scalable web application on AWS — a 9-pha
 
 ## 📜 Certifications
 
+<p align="center">
+  <a href="https://courses.cognitiveclass.ai/certificates/563ee71a3eba41c9862b2a63cb2b4983">
+    <img src="assets/certificates/cert-data-analysis-python.png" alt="Data Analysis with Python certificate" width="49%">
+  </a>
+  <a href="https://courses.cognitiveclass.ai/certificates/cd4a70d730414669a3d99deb9dba3807">
+    <img src="assets/certificates/cert-sql-and-relational-databases-101.png" alt="SQL and Relational Databases 101 certificate" width="49%">
+  </a>
+</p>
+
 | Certification | Issuer |
 |---------------|--------|
+| 🐍 [Data Analysis with Python](https://courses.cognitiveclass.ai/certificates/563ee71a3eba41c9862b2a63cb2b4983) | IBM (via Cognitive Class) |
+| 🛢️ [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/cd4a70d730414669a3d99deb9dba3807) | IBM Skills Network (via Cognitive Class) |
 | 🗄️ [Implementing and Developing SQL Server Objects](https://maharatech.gov.eg/mod/customcert/verify_certificate.php?code=YpilucUai3) | Mahara-Tech / ITI |
 | ☁️ [AWS Academy Cloud Foundations](https://www.credly.com/badges/ca221c21-5acd-48e1-8d85-abfe03274d16/public_url) | AWS Academy |
 | 🤖 [AWS Educate — Introduction to Generative AI](https://www.credly.com/badges/30a75f01-e494-46b5-ba56-58d1b75e90d6/public_url) | AWS Educate |
